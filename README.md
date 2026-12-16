@@ -13,42 +13,38 @@ Bilgisayar mühendisliği alanında özellikle otonom sistemler, uçuş kontrol 
 
 ## Otonom Sistemler ve İHA
 
-<img align="left" width="110" src="assets/art-gnc.svg" alt="Sabit kanat dalış ve toparlanma manevrası wireframe çizimi" />
-**Sabit Kanat Uçuş Kontrol ve Güdüm** — [fixedwing-dive-pullup-gnc](https://github.com/celalgurlek0/fixedwing-dive-pullup-gnc)
-
-TEKNOFEST Uluslararası İHA Yarışması sabit kanatlı kategorisinde Seren SİHA Takımı bünyesinde otonom uçuş ve görev yazılımları geliştiriyorum. PX4 Autopilot ve ROS 2 üzerinde kontrol mimarisi, manevra, hedef takibi ve uçuş emniyeti algoritmaları üzerine çalışıyorum.
-
-`PX4` `ROS 2` `Python` `C++` `GNC`
-
+<p>
+  <img align="left" width="110" src="assets/art-gnc.svg" alt="Sabit kanat dalış ve toparlanma manevrası wireframe çizimi" />
+  <strong>Sabit Kanat Uçuş Kontrol ve Güdüm</strong> — <a href="https://github.com/celalgurlek0/fixedwing-dive-pullup-gnc">fixedwing-dive-pullup-gnc</a><br />
+  TEKNOFEST Uluslararası İHA Yarışması sabit kanatlı kategorisinde Seren SİHA Takımı bünyesinde otonom uçuş ve görev yazılımları geliştiriyorum. PX4 Autopilot ve ROS 2 üzerinde kontrol mimarisi, manevra, hedef takibi ve uçuş emniyeti algoritmaları üzerine çalışıyorum.<br />
+  <code>PX4</code> <code>ROS 2</code> <code>Python</code> <code>C++</code> <code>GNC</code>
+</p>
 <br clear="left" />
 
-<img align="left" width="110" src="assets/art-gcs.svg" alt="Yer kontrol istasyonu ve telemetri wireframe çizimi" />
-**Yer Kontrol İstasyonu ve Simülasyon**
-
-Python ve PySide6 kullanarak gerçek zamanlı telemetri takibi ve uçuş kontrol arayüzü geliştiriyorum. Uçuş senaryolarını ve kontrol algoritmalarını Gazebo ortamında test edip doğruluyorum.
-
-`PySide6` `MAVLink` `Gazebo` `QGroundControl`
-
+<p>
+  <img align="left" width="110" src="assets/art-gcs.svg" alt="Yer kontrol istasyonu ve telemetri wireframe çizimi" />
+  <strong>Yer Kontrol İstasyonu ve Simülasyon</strong><br />
+  Python ve PySide6 kullanarak gerçek zamanlı telemetri takibi ve uçuş kontrol arayüzü geliştiriyorum. Uçuş senaryolarını ve kontrol algoritmalarını Gazebo ortamında test edip doğruluyorum.<br />
+  <code>PySide6</code> <code>MAVLink</code> <code>Gazebo</code> <code>QGroundControl</code>
+</p>
 <br clear="left" />
 
 ## Yazılım ve Araştırma
 
-<img align="left" width="110" src="assets/art-agents.svg" alt="Çoklu ajan gözlemci ağ wireframe çizimi" />
-**[logos-agent-observer](https://github.com/HumanAI-Devs/logos-agent-observer)**
-
-Çoklu ajan sistemlerinde mesaj akışlarını pasif olarak gözlemleyen ve çalışma zamanı hatası fırlatmadan oluşan olası davranışsal sapmaları inceleyen bir araştırma projesi.
-
-`Python` `Multi-Agent Systems` `Observability`
-
+<p>
+  <img align="left" width="110" src="assets/art-agents.svg" alt="Çoklu ajan gözlemci ağ wireframe çizimi" />
+  <strong><a href="https://github.com/HumanAI-Devs/logos-agent-observer">logos-agent-observer</a></strong><br />
+  Çoklu ajan sistemlerinde mesaj akışlarını pasif olarak gözlemleyen ve çalışma zamanı hatası fırlatmadan oluşan olası davranışsal sapmaları inceleyen bir araştırma projesi.<br />
+  <code>Python</code> <code>Multi-Agent Systems</code> <code>Observability</code>
+</p>
 <br clear="left" />
 
-<img align="left" width="110" src="assets/art-web.svg" alt="Üç katmanlı web mimarisi wireframe çizimi" />
-**[TryFinallyProject](https://github.com/emrullah-enis-ctnky/TryFinallyProject)**
-
-TypeScript ve Next.js kullanılarak ekip halinde geliştirilen, kullanıcı etkileşimi ve veritabanı yönetimi içeren web uygulaması.
-
-`TypeScript` `Next.js` `PostgreSQL`
-
+<p>
+  <img align="left" width="110" src="assets/art-web.svg" alt="Üç katmanlı web mimarisi wireframe çizimi" />
+  <strong><a href="https://github.com/emrullah-enis-ctnky/TryFinallyProject">TryFinallyProject</a></strong><br />
+  TypeScript ve Next.js kullanılarak ekip halinde geliştirilen, kullanıcı etkileşimi ve veritabanı yönetimi içeren web uygulaması.<br />
+  <code>TypeScript</code> <code>Next.js</code> <code>PostgreSQL</code>
+</p>
 <br clear="left" />
 
 ## Teknik Yetkinlikler
