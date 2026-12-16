@@ -7,8 +7,8 @@ Otonom Sistemler · Gömülü Sistemler · Yazılım Geliştirme
 
 Otonom sistemler, uçuş kontrol yazılımları ve gömülü sistemler üzerine çalışıyorum. Teorik altyapımı simülasyon ve gerçek zamanlı mühendislik projelerine aktarıyorum.
 
-> <em>“Tuvânâ buved her ki dânâ buved / Zi dâniş dil-i pîr burnâ buved”</em><br />
-> <sub>Bilgili olan güçlü olur; bilgiyle yaşlının gönlü gençleşir.</sub><br />
+> <sub><em>Tuvânâ buved her ki dânâ buved / Zi dâniş dil-i pîr burnâ buved</em></sub><br />
+> <em>“Bilgili olan güçlü olur; bilgiyle yaşlının gönlü gençleşir.”</em><br />
 > <sub>— <strong>Firdevsî</strong>, <em>Şehname</em></sub>
 
 <p align="center">
