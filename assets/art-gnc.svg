@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 110" width="120" height="110" fill="none" role="img" aria-label="Sabit kanat dalış ve toparlanma manevrası wireframe çizimi">
+  <defs>
+    <linearGradient id="wf-grad" gradientUnits="userSpaceOnUse" x1="8" y1="12" x2="96" y2="96">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="54%" stop-color="#818CF8" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+    <linearGradient id="wf-accent" gradientUnits="userSpaceOnUse" x1="28" y1="86" x2="62" y2="54">
+      <stop offset="0%" stop-color="#FB923C" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <linearGradient id="floor-fade" gradientUnits="userSpaceOnUse" x1="8" y1="96" x2="94" y2="96">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="24%" stop-color="#818CF8" stop-opacity="0.50" />
+      <stop offset="76%" stop-color="#34D399" stop-opacity="0.50" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .dive-flow {
+      stroke-dasharray: 5 5;
+      animation: gncFlow 12s linear infinite;
+    }
+    @keyframes gncFlow {
+      from { stroke-dashoffset: 160; }
+      to { stroke-dashoffset: 0; }
+    }
+  </style>
+
+  <!-- Subtle minimum-altitude safety floor datum (frameless) -->
+  <line x1="8" y1="96" x2="94" y2="96" stroke="url(#floor-fade)" stroke-width="0.9" stroke-dasharray="3 4" />
+  <line x1="45" y1="86" x2="45" y2="96" stroke="#818CF8" stroke-width="0.8" stroke-dasharray="2 2" stroke-opacity="0.52" />
+
+  <!-- Dive-and-pull-up curved trajectory -->
+  <path d="M9,13 C10.17,18.5 12.83,35.67 16,46 C19.17,56.33 23.17,68.33 28,75 C32.83,81.67 38.83,86 45,86 C51.17,86 59.17,81.33 65,75 C70.83,68.67 75.5,57.5 80,48 C84.5,38.5 90,23 92,18" fill="none" stroke="url(#wf-grad)" stroke-width="0.8" stroke-opacity="0.24" stroke-linecap="round" />
+  <path d="M9,13 C10.17,18.5 12.83,35.67 16,46 C19.17,56.33 23.17,68.33 28,75 C32.83,81.67 38.83,86 45,86 C51.17,86 59.17,81.33 65,75 C70.83,68.67 75.5,57.5 80,48 C84.5,38.5 90,23 92,18" fill="none" stroke="url(#wf-grad)" stroke-width="1.3" class="dive-flow" stroke-linecap="round" />
+
+  <!-- Entry & climb direction chevron -->
+  <path d="M87,22 L92,18 L93,24" fill="none" stroke="#34D399" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.90" />
+  <circle cx="9" cy="13" r="1.8" fill="#38BDF8" opacity="0.85" />
+
+  <!-- G-load curvature arc & normal load factor vector -->
+  <g>
+    <animate attributeName="opacity" values="0.94;0.48;0.94" dur="4.2s" repeatCount="indefinite" />
+    <path d="M31,70 A18,18 0 0,0 59,70" fill="none" stroke="url(#wf-accent)" stroke-width="1.1" stroke-dasharray="2.5 2.5" stroke-linecap="round" />
+    <line x1="45" y1="84" x2="45" y2="57" stroke="#FB923C" stroke-width="1.25" stroke-linecap="round" />
+    <path d="M41.8,61.6 L45,56.4 L48.2,61.6" fill="none" stroke="#FB923C" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="45" cy="86" r="2.2" fill="none" stroke="#FB923C" stroke-width="1.15" />
+    <circle cx="45" cy="51.5" r="1.4" fill="#FB923C" opacity="0.68" />
+  </g>
+
+  <!-- Wireframe Fixed-Wing UAV executing pull-up -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 1.2 -2.0; 0 0" dur="5.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1" />
+      <path d="M60.33,45.25 L59.77,45.82 L59.2,46.68 L58.79,47.47 L59.26,46.73 L59.85,45.9 Z" fill="none" stroke="url(#wf-grad)" stroke-width="0.78" stroke-opacity="0.48" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M60.33,45.25 L57.37,44.78 L56.65,46.59 L58.79,47.47" fill="none" stroke="url(#wf-grad)" stroke-width="1.25" stroke-opacity="0.96" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M76.94,46.93 L68.32,46.06 L60.33,45.25" fill="none" stroke="url(#wf-grad)" stroke-width="1.25" stroke-opacity="0.96" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M75.56,48.28 L67.36,47.01 L59.77,45.82" fill="none" stroke="url(#wf-grad)" stroke-width="0.85" stroke-opacity="0.6" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M68.32,46.06 L67.37,47.02 L66.42,48.49 L65.74,49.85 L66.52,48.59 L67.53,47.17 Z" fill="none" stroke="url(#wf-grad)" stroke-width="0.78" stroke-opacity="0.48" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M73.27,52.42 L65.74,49.85 L58.79,47.47" fill="none" stroke="url(#wf-grad)" stroke-width="1.25" stroke-opacity="0.96" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M82.78,42.72 L81.83,41.98 L80.82,41.53 L80.35,41.64 L80.69,42.25 L81.43,42.77 L82.35,43.13 L82.91,43.11 Z" fill="none" stroke="url(#wf-grad)" stroke-width="0.78" stroke-opacity="0.48" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M76.94,46.93 L75.57,48.3 L74.24,50.45 L73.27,52.42 L74.39,50.6 L75.82,48.54 Z" fill="none" stroke="url(#wf-grad)" stroke-width="0.78" stroke-opacity="0.48" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M84.58,38.47 L82.9,40.02 L80.69,42.25 L77.9,45.94 L75.12,50.34 L72.55,54.73 L69.92,59.11 L67.12,63.51 L65.14,66.67" fill="none" stroke="url(#wf-grad)" stroke-width="1.25" stroke-opacity="0.96" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M84.65,38.51 L83.8,40.52 L82.35,43.13 L79.9,47.04 L77.01,51.4 L74.1,55.63 L70.98,59.75 L67.84,63.96 L65.54,66.92" fill="none" stroke="url(#wf-grad)" stroke-width="1.25" stroke-opacity="0.96" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M77.43,51 L76.37,50.21 L75.26,49.68 L74.74,49.74 L75.12,50.34 L75.98,50.96 L77.01,51.4 L77.62,51.43 Z" fill="none" stroke="url(#wf-grad)" stroke-width="0.78" stroke-opacity="0.48" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M84.59,38.44 L83.04,39.7 L80.82,41.53 L77.99,45.09 L75.26,49.68 L72.64,54.25 L69.94,58.8 L67.09,63.3 L65.11,66.56" fill="none" stroke="url(#wf-grad)" stroke-width="1.25" stroke-opacity="0.96" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M84.66,38.49 L84,40.25 L82.78,42.72 L80.39,46.58 L77.43,51 L74.34,55.29 L71.08,59.52 L67.87,63.8 L65.55,66.84" fill="none" stroke="url(#wf-grad)" stroke-width="1.25" stroke-opacity="0.96" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M79.11,47.5 L77.74,48.89 L76.39,51.07 L75.41,53.07 L76.55,51.22 L77.98,49.14 Z" fill="none" stroke="url(#wf-grad)" stroke-width="0.78" stroke-opacity="0.48" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M71.08,59.52 L70.51,59.1 L69.94,58.8 L69.69,58.81 L69.92,59.11 L70.43,59.48 L70.98,59.75 L71.25,59.77 Z" fill="none" stroke="url(#wf-grad)" stroke-width="0.78" stroke-opacity="0.48" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M59.08,60.3 L58.63,60.89 L57.85,62.1 L58.66,60.97 Z" fill="none" stroke="url(#wf-grad)" stroke-width="0.78" stroke-opacity="0.48" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M67.91,62.04 L59.08,60.3" fill="none" stroke="url(#wf-grad)" stroke-width="1.25" stroke-opacity="0.96" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M65.82,65.18 L57.85,62.1" fill="none" stroke="url(#wf-grad)" stroke-width="1.25" stroke-opacity="0.96" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M68.25,62.17 L67.04,63.35" fill="none" stroke="url(#wf-grad)" stroke-width="1.25" stroke-opacity="0.96" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M66.16,65.31 L65.77,65.25" fill="none" stroke="url(#wf-grad)" stroke-width="1.25" stroke-opacity="0.96" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M79.11,47.5 L85.48,50.71 L92.55,54.28" fill="none" stroke="url(#wf-grad)" stroke-width="1.25" stroke-opacity="0.96" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M77.72,48.87 L84.46,51.78 L91.92,54.98" fill="none" stroke="url(#wf-grad)" stroke-width="0.85" stroke-opacity="0.6" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M85.48,50.71 L84.47,51.79 L83.46,53.44 L82.72,54.94 L83.56,53.54 L84.63,51.95 Z" fill="none" stroke="url(#wf-grad)" stroke-width="0.78" stroke-opacity="0.48" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M75.41,53.07 L82.72,54.94 L90.8,57.01" fill="none" stroke="url(#wf-grad)" stroke-width="1.25" stroke-opacity="0.96" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M67.04,63.35 L66.48,63.94 L65.77,65.25 L66.71,64.09 Z" fill="none" stroke="url(#wf-grad)" stroke-width="0.78" stroke-opacity="0.48" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M92.55,54.28 L91.92,54.99 L91.28,56.05 L90.8,57.01 L91.33,56.1 L92.01,55.07 Z" fill="none" stroke="url(#wf-grad)" stroke-width="0.78" stroke-opacity="0.48" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M92.55,54.28 L90.9,54.25 L89.84,56.42 L90.8,57.01" fill="none" stroke="url(#wf-grad)" stroke-width="1.25" stroke-opacity="0.96" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>
