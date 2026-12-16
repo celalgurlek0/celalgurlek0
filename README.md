@@ -5,7 +5,7 @@
 **Bilgisayar Mühendisliği Öğrencisi · Türk-Alman Üniversitesi**  
 Otonom Sistemler · Gömülü Sistemler · Yazılım Geliştirme
 
-Bilgisayar mühendisliği alanında özellikle otonom sistemler, uçuş kontrol yazılımları ve gömülü sistemlerle ilgileniyorum. Teorik bilgimi farklı mühendislik projelerinde uygulamaya ve bu alanlarda kendimi geliştirmeye çalışıyorum.
+Otonom sistemler, uçuş kontrol yazılımları ve gömülü sistemler üzerine çalışıyorum. Teorik altyapımı simülasyon ve gerçek zamanlı mühendislik projelerine aktarıyorum.
 
 <p align="center">
   <img src="assets/divider.svg" width="100%" alt="" />
@@ -15,17 +15,17 @@ Bilgisayar mühendisliği alanında özellikle otonom sistemler, uçuş kontrol 
 
 <p>
   <img align="left" width="110" src="assets/art-gnc.svg" alt="Sabit kanat dalış ve toparlanma manevrası wireframe çizimi" />
-  <strong>Sabit Kanat Uçuş Kontrol ve Güdüm</strong> — <a href="https://github.com/celalgurlek0/fixedwing-dive-pullup-gnc">fixedwing-dive-pullup-gnc</a><br />
-  TEKNOFEST Uluslararası İHA Yarışması sabit kanatlı kategorisinde Seren SİHA Takımı bünyesinde otonom uçuş ve görev yazılımları geliştiriyorum. PX4 Autopilot ve ROS 2 üzerinde kontrol mimarisi, manevra, hedef takibi ve uçuş emniyeti algoritmaları üzerine çalışıyorum.<br />
-  <code>PX4</code> <code>ROS 2</code> <code>Python</code> <code>C++</code> <code>GNC</code>
+  <strong>Sabit Kanat Dalış ve Toparlanma (GNC)</strong> — <a href="https://github.com/celalgurlek0/fixedwing-dive-pullup-gnc">fixedwing-dive-pullup-gnc</a><br />
+  Sabit kanatlı İHA'lar için PX4 ve ROS 2 üzerinde geliştirdiğim otonom dalış ve toparlanma kontrolcüsü. Kinematik G-yükü koruması, durum makinesi tabanlı manevra yönetimi.<br />
+  <code>PX4</code> <code>ROS 2</code> <code>Python</code> <code>Gazebo</code> <code>GNC</code>
 </p>
 <br clear="left" />
 
 <p>
-  <img align="left" width="110" src="assets/art-gcs.svg" alt="Yer kontrol istasyonu ve telemetri wireframe çizimi" />
-  <strong>Yer Kontrol İstasyonu ve Simülasyon</strong><br />
-  Python ve PySide6 kullanarak gerçek zamanlı telemetri takibi ve uçuş kontrol arayüzü geliştiriyorum. Uçuş senaryolarını ve kontrol algoritmalarını Gazebo ortamında test edip doğruluyorum.<br />
-  <code>PySide6</code> <code>MAVLink</code> <code>Gazebo</code> <code>QGroundControl</code>
+  <img align="left" width="110" src="assets/art-gcs.svg" alt="Sabit kanat İHA görev ve telemetri mimarisi wireframe çizimi" />
+  <strong>Seren SİHA Takımı</strong> — <a href="https://github.com/SEREN-Flight-Systems">SEREN-Flight-Systems</a><br />
+  TEKNOFEST Uluslararası İHA Yarışması sabit kanat kategorisinde otonom uçuş ve görev yazılımları geliştiriyorum. ROS 2 tabanlı görev mimarisi, aviyonik haberleşme, simülasyon testleri ve telemetri sistemleri üzerine çalışıyorum.<br />
+  <code>PX4</code> <code>ROS 2</code> <code>MAVLink</code> <code>Gazebo</code> <code>PySide6</code>
 </p>
 <br clear="left" />
 
@@ -34,7 +34,7 @@ Bilgisayar mühendisliği alanında özellikle otonom sistemler, uçuş kontrol 
 <p>
   <img align="left" width="110" src="assets/art-agents.svg" alt="Çoklu ajan gözlemci ağ wireframe çizimi" />
   <strong><a href="https://github.com/HumanAI-Devs/logos-agent-observer">logos-agent-observer</a></strong><br />
-  Çoklu ajan sistemlerinde mesaj akışlarını pasif olarak gözlemleyen ve çalışma zamanı hatası fırlatmadan oluşan olası davranışsal sapmaları inceleyen bir araştırma projesi.<br />
+  Çoklu ajan sistemlerindeki mesaj akışlarını pasif olarak izleyen, çalışma zamanı hatası üretmeden gelişen davranışsal sapmaları inceleyen araştırma projesi.<br />
   <code>Python</code> <code>Multi-Agent Systems</code> <code>Observability</code>
 </p>
 <br clear="left" />
@@ -42,7 +42,7 @@ Bilgisayar mühendisliği alanında özellikle otonom sistemler, uçuş kontrol 
 <p>
   <img align="left" width="110" src="assets/art-web.svg" alt="Üç katmanlı web mimarisi wireframe çizimi" />
   <strong><a href="https://github.com/emrullah-enis-ctnky/TryFinallyProject">TryFinallyProject</a></strong><br />
-  TypeScript ve Next.js kullanılarak ekip halinde geliştirilen, kullanıcı etkileşimi ve veritabanı yönetimi içeren web uygulaması.<br />
+  TypeScript, Next.js ve PostgreSQL ile ekip halinde geliştirilen tam yığın web uygulaması.<br />
   <code>TypeScript</code> <code>Next.js</code> <code>PostgreSQL</code>
 </p>
 <br clear="left" />
